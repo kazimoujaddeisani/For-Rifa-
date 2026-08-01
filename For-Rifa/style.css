@@ -1,0 +1,338 @@
+/* Google Font */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#050505;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#ff4f81;
+    border-radius:20px;
+}
+
+/* Music Button */
+
+#musicBtn{
+    position:fixed;
+    top:20px;
+    right:20px;
+    width:55px;
+    height:55px;
+    border:none;
+    border-radius:50%;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(12px);
+    color:#fff;
+    font-size:22px;
+    cursor:pointer;
+    z-index:9999;
+    transition:.3s;
+}
+
+#musicBtn:hover{
+    transform:scale(1.1);
+    background:#ff4f81;
+}
+
+/* Hero */
+
+.hero{
+    height:100vh;
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.65)),
+    url("images/1.jpg") center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    position:relative;
+}
+
+.overlay{
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.25);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+    max-width:800px;
+    padding:20px;
+}
+
+.hero h3{
+    font-size:32px;
+    color:#ffd6e6;
+    margin-bottom:10px;
+}
+
+.hero h1{
+    font-size:72px;
+    color:#fff;
+    margin-bottom:20px;
+    text-shadow:0 0 25px #ff4f81;
+}
+
+.hero p{
+    font-size:20px;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    border-radius:50px;
+    text-decoration:none;
+    background:#ff4f81;
+    color:#fff;
+    transition:.3s;
+    font-weight:600;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 30px rgba(255,79,129,.45);
+}
+
+/* Gallery */
+
+.gallery{
+    padding:100px 8%;
+    text-align:center;
+}
+
+.gallery h2{
+    font-size:42px;
+    margin-bottom:45px;
+}
+
+.slider{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:20px;
+}
+
+.slides{
+    width:900px;
+    max-width:100%;
+    height:560px;
+    overflow:hidden;
+    border-radius:25px;
+    position:relative;
+    box-shadow:0 20px 60px rgba(0,0,0,.45);
+}
+
+.slide{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    position:absolute;
+    opacity:0;
+    transition:opacity 1s ease;
+}
+
+.slide.active{
+    opacity:1;
+}
+
+.prev,
+.next{
+    width:60px;
+    height:60px;
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+    color:#fff;
+    font-size:22px;
+    background:#ff4f81;
+    transition:.3s;
+}
+
+.prev:hover,
+.next:hover{
+    transform:scale(1.08);
+}
+
+/* Love */
+
+.love-message{
+    padding:100px 8%;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    border-radius:25px;
+    padding:50px;
+    text-align:center;
+}
+
+.container h2{
+    font-size:40px;
+    margin-bottom:25px;
+}
+
+.container p{
+    line-height:2;
+    font-size:18px;
+}
+
+/* Proposal */
+
+.proposal{
+    padding:100px 8%;
+    display:flex;
+    justify-content:center;
+}
+
+.proposal-card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    border-radius:30px;
+    padding:60px;
+    text-align:center;
+    max-width:700px;
+    width:100%;
+}
+
+.proposal-card h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.proposal-card p{
+    font-size:18px;
+    margin-bottom:35px;
+}
+
+#yesBtn,
+#noBtn{
+    padding:15px 35px;
+    border:none;
+    border-radius:50px;
+    margin:10px;
+    cursor:pointer;
+    color:#fff;
+    font-size:18px;
+    transition:.3s;
+}
+
+#yesBtn{
+    background:#28a745;
+}
+
+#noBtn{
+    background:#dc3545;
+}
+
+#yesBtn:hover,
+#noBtn:hover{
+    transform:scale(1.08);
+}
+
+/* Final */
+
+.final-message{
+    padding:100px 20px;
+    text-align:center;
+}
+
+.final-message h2{
+    font-size:55px;
+    color:#ff7fa7;
+    margin-bottom:20px;
+}
+
+.final-message p{
+    font-size:22px;
+}
+
+/* Footer */
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#111;
+    color:#aaa;
+}
+
+/* Canvas */
+
+#confetti-canvas,
+#fireworks{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:999;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:46px;
+}
+
+.hero h3{
+    font-size:24px;
+}
+
+.hero p{
+    font-size:17px;
+}
+
+.gallery h2,
+.container h2,
+.proposal-card h2{
+    font-size:30px;
+}
+
+.slides{
+    height:420px;
+}
+
+.slider{
+    gap:10px;
+}
+
+.prev,
+.next{
+    width:45px;
+    height:45px;
+    font-size:18px;
+}
+
+.container,
+.proposal-card{
+    padding:30px 20px;
+}
+
+.final-message h2{
+    font-size:34px;
+}
+
+.final-message p{
+    font-size:18px;
+}
+
+}

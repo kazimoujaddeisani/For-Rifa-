@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Rifa ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+    <!-- Google Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Background Music -->
+    <audio id="bgMusic" loop>
+        <source src="music/song.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Music Button -->
+    <button id="musicBtn">
+        <i class="fa-solid fa-music"></i>
+    </button>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="overlay"></div>
+
+        <div class="hero-content" data-aos="zoom-in">
+
+            <h3>Happy Birthday</h3>
+
+            <h1>Rifa ❤️</h1>
+
+            <p>
+                Every moment with you feels magical.
+                Today is your special day,
+                and this little website is made only for you.
+            </p>
+
+            <a href="#gallery" class="btn">
+                Start Journey
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="gallery">
+
+        <h2 data-aos="fade-up">
+            Beautiful Memories
+        </h2>
+
+        <div class="slider">
+
+            <button class="prev">
+                <i class="fa-solid fa-angle-left"></i>
+            </button>
+
+            <div class="slides">
+
+                <img src="images/1.jpg" class="slide active">
+                <img src="images/2.jpg" class="slide">
+                <img src="images/3.jpg" class="slide">
+                <img src="images/4.jpg" class="slide">
+                <img src="images/5.jpg" class="slide">
+                <img src="images/6.jpg" class="slide">
+                <img src="images/7.jpg" class="slide">
+                <img src="images/8.jpg" class="slide">
+                <img src="images/9.jpg" class="slide">
+                <img src="images/10.jpg" class="slide">
+                <img src="images/11.jpg" class="slide">
+                <img src="images/12.jpg" class="slide">
+                <img src="images/13.jpg" class="slide">
+                <img src="images/14.jpg" class="slide">
+
+            </div>
+
+            <button class="next">
+                <i class="fa-solid fa-angle-right"></i>
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Love Message -->
+
+    <section class="love-message">
+
+        <div class="container" data-aos="fade-up">
+
+            <h2>To My Special Girl ❤️</h2>
+
+            <p>
+
+                Happy Birthday, Rifa.
+
+                Thank you for bringing happiness into my life.
+                Your smile is the most beautiful thing I have ever seen.
+                I hope every dream of yours comes true.
+                May today be filled with love, laughter,
+                and unforgettable memories.
+
+                You are truly special.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Proposal -->
+
+    <section class="proposal">
+
+        <div class="proposal-card" data-aos="zoom-in">
+
+            <h2>One More Question... ❤️</h2>
+
+            <p>
+
+                Every love story is beautiful,
+                but I want ours to be my favorite forever.
+
+            </p>
+
+            <button id="yesBtn">
+                Yes ❤️
+            </button>
+
+            <button id="noBtn">
+                No 😢
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- Final Message -->
+
+    <section class="final-message">
+
+        <h2>
+            I Love You Forever ❤️
+        </h2>
+
+        <p>
+
+            Happy Birthday Again,
+            My Beautiful Princess.
+
+        </p>
+
+    </section>
+
+    <!-- Confetti Canvas -->
+
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Fireworks Canvas -->
+
+    <canvas id="fireworks"></canvas>
+
+    <!-- Footer -->
+
+    <footer>
+
+        Made with ❤️ Just For Rifa
+
+    </footer>
+
+    <!-- JS Libraries -->
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/fireworks-js@2.10.8/dist/index.umd.js"></script>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- Main JS -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
